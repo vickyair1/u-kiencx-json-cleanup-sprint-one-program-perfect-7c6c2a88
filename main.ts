@@ -4,7 +4,8 @@ import { writeFileSync } from "node:fs";
 // JSON array of objects from stdin, keeps the first record for each id,
 // sorts the survivors by ascending numeric id, and writes the resulting
 // JSON array to stdout with every field preserved.
-const entry = `// JSON cleanup: first record per id wins, survivors sorted by numeric id.
+const entry = `// JSON cleanup: first record per id wins, survivors sorted by numeric id;
+// empty input yields an empty array.
 const { readFileSync } = require("node:fs");
 
 const input = readFileSync(0, "utf8").trim();
